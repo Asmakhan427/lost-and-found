@@ -745,3 +745,15 @@ button.lrow:active, a.lrow:active { background: var(--tint); }
   .stamped .tag .t { padding-right: 0; }
   .stamped .stamp:not(.small) { top: -14px !important; margin-top: 0 !important; right: 10px !important; font-size: 12px; padding: 3px 9px; }
 }
+
+/* phones: size to the visible screen (dvh leaves out the browser's address bar), so Welcome and Sign in fit without scrolling */
+@supports (height: 100dvh) {
+  body, .phone, .welcome, .auth { min-height: 100dvh; }
+  @media (min-width: 640px) and (min-height: 560px) { .phone, .welcome, .auth { min-height: calc(100dvh - 48px); } }
+}
+.phone.white.no-tabs:has(> .auth, > .welcome) { padding-bottom: 0; }
+@media (max-width: 767.98px) and (min-height: 560px) {
+  .welcome .wave { min-height: clamp(280px, 46dvh, 470px) !important; padding-top: clamp(36px, 7dvh, 80px); }  /* beats the inline height from Wave.jsx */
+  .auth .wave { min-height: clamp(220px, 32dvh, 300px) !important; padding-top: clamp(26px, 5dvh, 48px); }
+  .auth .wave.short { min-height: clamp(200px, 28dvh, 260px) !important; padding-top: clamp(22px, 4dvh, 34px); }
+}
