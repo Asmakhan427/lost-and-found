@@ -1,12 +1,10 @@
-# Lost & Found – FAST NUCES (CS3014 Phase 4, Section 7)
+# Lost & Found – FAST NUCES 
 
 A campus lost-and-found web app built from our Figma hi-fi design (navy + orange design system).
 Students search found items, report what they lost, post what they found, and claim an item by describing a hidden
 detail. The **Lost & Found desk** – never the finder – checks every claim and gives the owner a pickup code.
 
-**Team:** Asma Khan (24F-0649, group leader) · Bushra Khan (24F-0837) · BCS-5B
-
-## Screenshots
+## Output
 Taken from the app in demo mode (`npm run dev:mock`), phone width 360 px.
 
 | Welcome | Sign in | Home | Search |
