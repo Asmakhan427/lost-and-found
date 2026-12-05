@@ -1,0 +1,6 @@
+node_modules
+dist
+# never commit keys (Section 7.6)
+.env
+.env.local
+.env.*.local
