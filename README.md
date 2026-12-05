@@ -80,6 +80,12 @@ student. Campus emails such as `f240649@cfd.nu.edu.pk` are accepted.
 | Confirm / Undo | *Send claim* → “Send this claim?”; close the claim sheet with text → “Discard your answer?”; leave a report form → “Leave this report?”; *I found it myself* → Undo toast; *Log out* → “Log out?” |
 | Session expired | Sign out in another tab (Supabase): the app returns to Sign in with “Your session has expired” |
 
+## Who built what
+| Member | Screens and code |
+|---|---|
+| **Asma Khan** (24F-0649, group leader) | S-01 Welcome, S-03 Sign in / Sign up / Forgot password / Set new password, S-04 Home, S-07 Search, S-08 Item details, S-09 Claim + Claim sent, S-12 Notifications, S-15 Account; shared components (`src/components/ui.jsx`, `Wave.jsx`), design tokens and motion (`src/styles.css`), data layer (`src/data/api.js`); joined both parts into one app, set up the Supabase project and desk account, deployed it on Vercel, full test pass (`TESTING.md`), README and demo video |
+| **Bushra Khan** (24F-0837) | S-17 Report an item, S-06 Report a lost item + Report submitted, S-05 Report a found item + Item posted, S-11 My Posts & Claims, S-16 Lost & Found desk; step components (`src/components/Steps.jsx`); Supabase schema and SQL fixes (`supabase/`) |
+
 ## Tech
 React 18 + Vite 5, React Router 6, Supabase (Auth + Postgres with Row Level Security and triggers), Leaflet + OpenStreetMap
 (campus map, loaded only when opened), Material Symbols Rounded icons, Inter and Fraunces fonts.
